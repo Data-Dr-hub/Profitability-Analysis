@@ -1,0 +1,8 @@
+product_id,product_name,category,base_unit_price,base_unit_cost,shipping_weight_kg
+PROD-001,Air Fryer,Home Appliances,89.99,52.0,5.4
+PROD-002,Blender,Home Appliances,59.99,33.5,3.1
+PROD-003,Electric Kettle,Home Appliances,34.99,18.0,1.6
+PROD-004,Hair Dryer,Personal Care,39.99,20.5,0.9
+PROD-005,Electric Toothbrush,Personal Care,49.99,25.0,0.4
+PROD-006,Wireless Earbuds,Tech Accessories,69.99,34.0,0.15
+PROD-007,Portable Charger,Tech Accessories,39.99,19.0,0.3
