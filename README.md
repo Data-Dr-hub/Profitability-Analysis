@@ -8,6 +8,8 @@
 
 **Python · pandas · matplotlib · Business Analytics · Jupyter**
 
+[![View Pitch Deck](https://img.shields.io/badge/View%20Pitch%20Deck-Live%20Presentation-5B9BFF?style=for-the-badge&logo=google-chrome&logoColor=white)](https://urbancartdiagnostic.netlify.app/)
+
 </div>
 
 ---
